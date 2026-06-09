@@ -1,0 +1,49 @@
+{
+  "race": "Halifax Race_1",
+  "subject": "USA",
+  "winner": "ESP",
+  "esp_stats": {
+    "mean": 9.006784885327644,
+    "std": 4.693538792388961,
+    "max": 63.692336082458496,
+    "pct_within2": 2.507836990595611,
+    "pct_within5": 14.890282131661442,
+    "n": 638
+  },
+  "usa_stats": {
+    "mean": 7.71387710162414,
+    "std": 3.9332927859850133,
+    "max": 43.83281707763672,
+    "pct_within2": 5.617977528089887,
+    "pct_within5": 21.722846441947567,
+    "n": 801
+  },
+  "hypothesis": {
+    "mean_ok": false,
+    "std_ok": false,
+    "result": "NOT SUPPORTED \u2014 winner was not closer/steadier on these metrics"
+  },
+  "triangulation": {
+    "usa_q75_threshold": 9.89289665222168,
+    "n_high_moments": 201,
+    "n_matched": 169,
+    "esp_mean_at_high": 8.699458247811132,
+    "esp_overall_mean": 9.006784885327644,
+    "thresh_kmh": 3.0,
+    "pct_below_thresh": 2.9585798816568047,
+    "supports_hypothesis": false,
+    "usa_mean_at_high": 12.530334294472464,
+    "headline": "During USA's biggest gaps to optimal, ESP averaged 8.7 km/h off its OWN optimal (vs USA 12.5 km/h at those moments) \u2014 close to ESP's own race-long average, NOT decisively nearer optimal. The per-second VMG deficit metric does not, on this race, show the winner hugging its potential more tightly."
+  },
+  "recoverable": {
+    "gap_s": 162.0,
+    "gap_m": 2255.525880102977,
+    "esp_speed_kmh": 50.12279733562171,
+    "cumulative_deficit_m": 1716.337655111371,
+    "recoverable_m_capped": 1716.337655111371,
+    "sentence": "USA's gap to ESP at the finish was 2256 meters; the model identifies up to 1716 m of that as recoverable performance (better angle and trim) \u2014 the remainder is tactics, maneuvers, and starting position the tool doesn't address."
+  },
+  "takeaway": "On these held-out Halifax races the winner-closer-to-optimal pattern was NOT supported (ESP mean 9.0 vs USA 7.7 km/h; ESP std 4.7 vs USA 3.9).",
+  "model_note": "Model trained on Bermuda; both boats' Halifax data is held out (cross-venue validation).",
+  "model_rmse": 8.0818
+}

@@ -1,0 +1,86 @@
+{
+  "model": "XGBoost",
+  "feature_list": [
+    "TWS_SGP_km_h_1",
+    "ABS_TWA_deg",
+    "CURRENT_DIRECTION_deg",
+    "CURRENT_MAGNITUDE_km_h_1",
+    "HEEL_deg",
+    "PITCH_deg",
+    "LEEWAY_deg",
+    "LENGTH_RH_P_mm",
+    "LENGTH_RH_S_mm",
+    "LENGTH_RH_BOW_mm",
+    "TRK_LEG_NUM_unk",
+    "ANGLE_CA1_deg",
+    "ANGLE_CA2_deg",
+    "ANGLE_CA3_deg",
+    "ANGLE_CA4_deg",
+    "ANGLE_CA5_deg",
+    "ANGLE_CA6_deg",
+    "ANGLE_WING_TWIST_deg",
+    "ANGLE_WING_ROT_deg",
+    "PER_JIB_LEAD_pct",
+    "PER_JIB_SHEET_pct",
+    "ANGLE_DB_RAKE_P_deg",
+    "ANGLE_DB_RAKE_S_deg",
+    "ANGLE_DB_CANT_P_deg",
+    "ANGLE_DB_CANT_S_deg",
+    "LENGTH_DB_H_P_mm",
+    "LENGTH_DB_H_S_mm",
+    "ANGLE_RUD_RAKE_P_deg",
+    "ANGLE_RUD_RAKE_S_deg"
+  ],
+  "n_features": 29,
+  "val_races": [
+    "Race_7"
+  ],
+  "split": {
+    "train_rows": 40585,
+    "val_rows": 8472,
+    "test_rows": 24936,
+    "train_races": [
+      "Race_1",
+      "Race_2",
+      "Race_3",
+      "Race_4",
+      "Race_5",
+      "Race_6",
+      "Race_8"
+    ],
+    "val_races": [
+      "Race_7"
+    ],
+    "test_event": "Halifax"
+  },
+  "best_params": {
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 3,
+    "n_estimators": 856
+  },
+  "best_val_rmse": 4.981,
+  "baselines": {
+    "mean_baseline": {
+      "RMSE": 39.7314,
+      "MAE": 36.2423,
+      "R2": -0.002
+    },
+    "polar_baseline": {
+      "RMSE": 10.2676,
+      "MAE": 6.8462,
+      "R2": 0.9328
+    }
+  },
+  "test_metrics_xgb": {
+    "RMSE": 8.0818,
+    "MAE": 6.3154,
+    "R2": 0.9585
+  },
+  "improvement_pct": {
+    "vs_mean_rmse": 79.66,
+    "vs_polar_rmse": 21.29
+  }
+}
